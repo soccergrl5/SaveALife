@@ -1,0 +1,101 @@
+using System;
+using System.IO;
+using SafeALife.Questions;
+using TMPro;
+using UnityEngine;
+using UnityEngine.UI;
+
+namespace SafeALife.ThemeDetail
+{
+    public class LoadProgress : MonoBehaviour
+    {
+        [SerializeField] private TMP_Text progressText;
+        [SerializeField] private TMP_Text answersText;
+
+        private void Start()
+        {
+            string path = Application.persistentDataPath + "/" + PlayerPrefs.GetString("CurTheme") + ".json";
+
+            if (!File.Exists(path))
+            {
+                progressText.text = "Never done before!";
+                GetComponent<Image>().color = new Color(0.898039f, 0.164705f, 0.164705f);
+
+                return;
+            }
+            
+            string savedJson        = File.ReadAllText(path);
+            ProgressFormat progress = JsonUtility.FromJson<ProgressFormat>(savedJson);
+
+            progressText.text = "Last Done: " + progress.Day + "." + progress.Month + "." + progress.Year;
+            GetComponent<Image>().color = new Color(0.105882f, 0.854901f, 0.074509f);
+            
+            TextAsset questions = Resources.Load<TextAsset>(PlayerPrefs.GetString("CurTheme"));
+            QuestionFormat questionObject = JsonUtility.FromJson<QuestionFormat>(questions.text);
+
+            answersText.text = progress.CorrectAnswers + " / " + questionObject.Questions.Length;
+            
+            if (progress.CorrectAnswers < questionObject.Questions.Length ||
+                CurrentDateOverAMonth(progress.Year, progress.Month, progress.Day))
+                GetComponent<Image>().color = new Color(0.803921f, 0.972549f, 0.133333f);
+            
+            if (progress.CorrectAnswers == 0 || CurrentDateOverAYear(progress.Year, progress.Month, progress.Day))
+                GetComponent<Image>().color = new Color(0.898039f, 0.164705f, 0.164705f);
+        }
+
+        private bool CurrentDateOverAMonth(int doneYear, int doneMonth, int doneDay)
+        {
+            DateTime curDate = DateTime.Now;
+
+            if (doneYear < curDate.Year - 1)
+                return true;
+
+            if (doneYear == curDate.Year - 1)
+            {
+                if (doneMonth != 12)
+                    return true;
+
+                if (curDate.Month != 1)
+                    return true;
+
+                if (doneDay < curDate.Day)
+                    return true;
+
+                return false;
+            }
+
+            if (doneMonth < curDate.Month - 1)
+                return true;
+
+            if (doneMonth == curDate.Month - 1)
+            {
+                if (doneDay < curDate.Day)
+                    return true;
+            }
+            
+            return false;
+        }
+
+        private bool CurrentDateOverAYear(int doneYear, int doneMonth, int doneDay)
+        {
+            DateTime curDate = DateTime.Now;
+
+            if (doneYear < curDate.Year - 1)
+                return true;
+
+            if (doneYear == curDate.Year - 1)
+            {
+                if (doneMonth < curDate.Month)
+                    return true;
+
+                if (doneMonth == curDate.Month)
+                {
+                    if (doneDay < curDate.Day)
+                        return true;
+                }
+            }
+
+            return false;
+        }
+    }
+}

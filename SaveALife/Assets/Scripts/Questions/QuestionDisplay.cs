@@ -1,0 +1,123 @@
+using System;
+using TMPro;
+using UnityEngine;
+using UnityEngine.UI;
+
+namespace SafeALife.Questions
+{
+    public class QuestionDisplay : MonoBehaviour
+    {
+        [SerializeField] private TMP_Text questionText;
+        [SerializeField] private TMP_Text answer1Text;
+        [SerializeField] private TMP_Text answer2Text;
+        [SerializeField] private TMP_Text answer3Text;
+
+        [SerializeField] private Toggle answer1Toggle;
+        [SerializeField] private Toggle answer2Toggle;
+        [SerializeField] private Toggle answer3Toggle;
+
+        [SerializeField] private Image answer1Background;
+        [SerializeField] private Image answer2Background;
+        [SerializeField] private Image answer3Background;
+
+        [SerializeField] private Image background;
+
+        private int _correctAnswer = -1;
+        private int _currentAnswer = 0;
+        
+        private void Awake()
+        {
+            answer1Toggle.onValueChanged.AddListener(activated =>
+            {
+                if (!activated)
+                {
+                    if (_currentAnswer == 1)
+                        _currentAnswer = 0;
+                    return;
+                }
+
+                _currentAnswer = 1;
+                
+                answer2Toggle.isOn = false;
+                answer3Toggle.isOn = false;
+            });
+            
+            answer2Toggle.onValueChanged.AddListener(activated =>
+            {
+                if (!activated)
+                {
+                    if (_currentAnswer == 2)
+                        _currentAnswer = 0;
+                    return;
+                }
+
+                _currentAnswer = 2;
+
+                answer1Toggle.isOn = false;
+                answer3Toggle.isOn = false;
+            });
+            
+            answer3Toggle.onValueChanged.AddListener(activated =>
+            {
+                if (!activated)
+                {
+                    if (_currentAnswer == 3)
+                        _currentAnswer = 0;
+                    return;
+                }
+
+                _currentAnswer = 3;
+                
+                answer1Toggle.isOn = false;
+                answer2Toggle.isOn = false;
+            });
+        }
+
+        private void Start()
+        {
+            answer1Background.enabled = false;
+            answer2Background.enabled = false;
+            answer3Background.enabled = false;
+        }
+
+        public void EnterInformation(string question, string answer1, string answer2, string answer3, int correctAnswer)
+        {
+            questionText.text = question;
+            answer1Text.text = answer1;
+            answer2Text.text = answer2;
+            answer3Text.text = answer3;
+
+            _correctAnswer = correctAnswer;
+        }
+        
+        public bool IsCorrect() => _currentAnswer == _correctAnswer;
+
+        public void ChangeBackground()
+        {
+            bool correct = IsCorrect();
+            
+            background.color = correct ? new Color(0.105882f, 0.854901f, 0.074509f) : new Color(0.898039f, 0.164705f, 0.164705f);;
+
+            answer1Toggle.interactable = false;
+            answer2Toggle.interactable = false;
+            answer3Toggle.interactable = false;
+
+            if (correct) return;
+            
+            switch (_correctAnswer)
+            {
+                case 1:
+                    answer1Background.enabled = true;
+                    break;
+
+                case 2:
+                    answer2Background.enabled = true;
+                    break;
+
+                case 3:
+                    answer3Background.enabled = true;
+                    break;
+            }
+        }
+    }
+}
