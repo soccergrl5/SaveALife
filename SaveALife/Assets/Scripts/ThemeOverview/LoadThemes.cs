@@ -18,7 +18,7 @@ namespace SafeALife.ThemeOverview
                 GetComponent<RectTransform>().sizeDelta += new Vector2(0, 240);
                 
                 GameObject themeButton = Instantiate(themeButtonPrefab, transform);
-                themeButton.GetComponentInChildren<TMP_Text>().text = theme;
+                themeButton.GetComponentInChildren<TMP_Text>().text = theme.Replace('_', ' ');
                 themeButton.GetComponent<ThemeOverviewButton>().SetTheme(theme);
             }
             

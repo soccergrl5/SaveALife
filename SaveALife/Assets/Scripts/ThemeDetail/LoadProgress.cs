@@ -14,13 +14,23 @@ namespace SafeALife.ThemeDetail
 
         private void Start()
         {
-            string path = Application.persistentDataPath + "/" + PlayerPrefs.GetString("CurTheme") + ".json";
+            TextAsset questions = Resources.Load<TextAsset>(PlayerPrefs.GetString("CurTheme"));
+            QuestionFormat questionObject = JsonUtility.FromJson<QuestionFormat>(questions.text);
 
+            if (!questionObject.HasVideo)
+            {
+                Debug.Log("Image");
+            }
+            
+            string path = Application.persistentDataPath + "/" + PlayerPrefs.GetString("CurTheme") + ".json";
+            
             if (!File.Exists(path))
             {
                 progressText.text = "Never done before!";
                 GetComponent<Image>().color = new Color(0.898039f, 0.164705f, 0.164705f);
 
+                answersText.text = "0 / " + questionObject.Questions.Length;
+                
                 return;
             }
             
@@ -30,9 +40,6 @@ namespace SafeALife.ThemeDetail
             progressText.text = "Last Done: " + progress.Day + "." + progress.Month + "." + progress.Year;
             GetComponent<Image>().color = new Color(0.105882f, 0.854901f, 0.074509f);
             
-            TextAsset questions = Resources.Load<TextAsset>(PlayerPrefs.GetString("CurTheme"));
-            QuestionFormat questionObject = JsonUtility.FromJson<QuestionFormat>(questions.text);
-
             answersText.text = progress.CorrectAnswers + " / " + questionObject.Questions.Length;
             
             if (progress.CorrectAnswers < questionObject.Questions.Length ||

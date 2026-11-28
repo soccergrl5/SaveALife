@@ -1,0 +1,21 @@
+{
+  "Questions": [
+    "When should you carry someone to safety in an emergency?"
+  ],
+
+  "FirstAnswers": [
+    "Always carry them to safety, even when they aren’t in immediate emergency"
+  ],
+  "SecondAnswers": [
+    "Do not carry them unless they are in immediate danger and moving them is necessary"
+  ],
+  "ThirdAnswers": [
+    "Never carry them yourself. Contact emergency services and wait for them to carry the person."
+  ],
+
+  "CorrectAnswers": [
+    2
+  ],
+  
+  "HasVideo": true
+}

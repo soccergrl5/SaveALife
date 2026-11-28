@@ -7,7 +7,7 @@ namespace SafeALife.UI
     {
         private void Start()
         {
-            GetComponentInChildren<TMP_Text>().text = PlayerPrefs.GetString("CurTheme");
+            GetComponentInChildren<TMP_Text>().text = PlayerPrefs.GetString("CurTheme").Replace('_', ' ');
         }
     }
 }

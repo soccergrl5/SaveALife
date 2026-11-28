@@ -1,0 +1,26 @@
+{
+  "Questions": [
+    "What is the correct order when checking person’s breathing?",
+    "For how long should you check the person’s breathing?"
+  ],
+
+  "FirstAnswers": [
+    "1. look, listen and feel  2. open the airway  3. check responsiveness",
+    "10 Seconds"
+  ],
+  "SecondAnswers": [
+    "1. check responsiveness  2. open the airway  3. look, listen, feel",
+    "30 Seconds"
+  ],
+  "ThirdAnswers": [
+    "1. open the airway 2. loos, listen, feel  3. check responsiveness",
+    "60 Seconds"
+  ],
+
+  "CorrectAnswers": [
+    2,
+    1
+  ],
+  
+  "HasVideo": true
+}

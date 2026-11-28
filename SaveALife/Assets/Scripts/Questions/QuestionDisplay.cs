@@ -96,26 +96,47 @@ namespace SafeALife.Questions
         {
             bool correct = IsCorrect();
             
-            background.color = correct ? new Color(0.105882f, 0.854901f, 0.074509f) : new Color(0.898039f, 0.164705f, 0.164705f);;
+            // background.color = correct ? new Color(0.105882f, 0.854901f, 0.074509f) : new Color(0.898039f, 0.164705f, 0.164705f);
 
             answer1Toggle.interactable = false;
             answer2Toggle.interactable = false;
             answer3Toggle.interactable = false;
 
+            switch (_currentAnswer)
+            {
+                case 1:
+                    answer1Background.enabled = true;
+                    answer1Background.color = correct ? new Color(0.105882f, 0.854901f, 0.074509f) : new Color(0.898039f, 0.164705f, 0.164705f);
+                    break;
+
+                case 2:
+                    answer2Background.enabled = true;
+                    answer2Background.color = correct ? new Color(0.105882f, 0.854901f, 0.074509f) : new Color(0.898039f, 0.164705f, 0.164705f);
+                    break;
+
+                case 3:
+                    answer3Background.enabled = true;
+                    answer3Background.color = correct ? new Color(0.105882f, 0.854901f, 0.074509f) : new Color(0.898039f, 0.164705f, 0.164705f);
+                    break;
+            }
+            
             if (correct) return;
             
             switch (_correctAnswer)
             {
                 case 1:
                     answer1Background.enabled = true;
+                    answer1Background.color = new Color(0.105882f, 0.854901f, 0.074509f);
                     break;
 
                 case 2:
                     answer2Background.enabled = true;
+                    answer2Background.color = new Color(0.105882f, 0.854901f, 0.074509f);
                     break;
 
                 case 3:
                     answer3Background.enabled = true;
+                    answer3Background.color = new Color(0.105882f, 0.854901f, 0.074509f);
                     break;
             }
         }
