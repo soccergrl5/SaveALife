@@ -28,7 +28,7 @@ namespace SafeALife.ThemeDetail
             if (!File.Exists(path))
             {
                 progressText.text = "Never done before!";
-                GetComponent<Image>().color = new Color(0.898039f, 0.164705f, 0.164705f);
+                GetComponent<Image>().color = new Color(0.8078431f, 0.345098f, 0.345098f);
 
                 answersText.text = "0 / " + questionObject.Questions.Length;
                 
@@ -39,16 +39,16 @@ namespace SafeALife.ThemeDetail
             ProgressFormat progress = JsonUtility.FromJson<ProgressFormat>(savedJson);
 
             progressText.text = "Last Done: " + progress.Day + "." + progress.Month + "." + progress.Year;
-            GetComponent<Image>().color = new Color(0.105882f, 0.854901f, 0.074509f);
+            GetComponent<Image>().color = new Color(0.3882353f, 0.6666667f, 0.5019608f);
             
             answersText.text = progress.CorrectAnswers + " / " + questionObject.Questions.Length;
             
             if (progress.CorrectAnswers < questionObject.Questions.Length ||
                 CurrentDateOverAMonth(progress.Year, progress.Month, progress.Day))
-                GetComponent<Image>().color = new Color(1f, 0.854901f, 0.117647f);
+                GetComponent<Image>().color = new Color(0.8627451f, 0.7137255f, 0.3294118f);
             
             if (progress.CorrectAnswers == 0 || CurrentDateOverAYear(progress.Year, progress.Month, progress.Day))
-                GetComponent<Image>().color = new Color(0.898039f, 0.164705f, 0.164705f);
+                GetComponent<Image>().color = new Color(0.8078431f, 0.345098f, 0.345098f);
         }
 
         private bool CurrentDateOverAMonth(int doneYear, int doneMonth, int doneDay)

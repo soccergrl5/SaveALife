@@ -28,6 +28,9 @@ namespace SafeALife.Questions
         private int _currentAnswer = 0;
 
         private string _explanation;
+
+        private Color _greenHighlight = new Color(0.3882353f, 0.6666667f, 0.5019608f);
+        private Color _redHighlight = new Color(0.8078431f, 0.345098f, 0.345098f);
         
         private void Awake()
         {
@@ -84,19 +87,15 @@ namespace SafeALife.Questions
 
         private void Start()
         {
-            answer1Background.enabled = false;
-            answer2Background.enabled = false;
-            answer3Background.enabled = false;
-
             explainButton.gameObject.SetActive(false);
         }
 
         public void EnterInformation(string question, string answer1, string answer2, string answer3, int correctAnswer, string explanation)
         {
             questionText.text = question;
-            answer1Text.text = answer1;
-            answer2Text.text = answer2;
-            answer3Text.text = answer3;
+            answer1Text.text  = answer1;
+            answer2Text.text  = answer2;
+            answer3Text.text  = answer3;
 
             _correctAnswer = correctAnswer;
             _explanation   = explanation;
@@ -118,17 +117,23 @@ namespace SafeALife.Questions
             {
                 case 1:
                     answer1Background.enabled = true;
-                    answer1Background.color = correct ? new Color(0.105882f, 0.854901f, 0.074509f) : new Color(0.898039f, 0.164705f, 0.164705f);
+                    answer1Background.color   = correct ? _greenHighlight : _redHighlight;
+
+                    answer1Text.color = Color.white;
                     break;
 
                 case 2:
                     answer2Background.enabled = true;
-                    answer2Background.color = correct ? new Color(0.105882f, 0.854901f, 0.074509f) : new Color(0.898039f, 0.164705f, 0.164705f);
+                    answer2Background.color   = correct ? _greenHighlight : _redHighlight;
+                    
+                    answer2Text.color = Color.white;
                     break;
 
                 case 3:
                     answer3Background.enabled = true;
-                    answer3Background.color = correct ? new Color(0.105882f, 0.854901f, 0.074509f) : new Color(0.898039f, 0.164705f, 0.164705f);
+                    answer3Background.color   = correct ? _greenHighlight : _redHighlight;
+                    
+                    answer3Text.color = Color.white;
                     break;
             }
             
@@ -138,17 +143,23 @@ namespace SafeALife.Questions
             {
                 case 1:
                     answer1Background.enabled = true;
-                    answer1Background.color = new Color(0.105882f, 0.854901f, 0.074509f);
+                    answer1Background.color   = _greenHighlight;
+                    
+                    answer1Text.color = Color.white;
                     break;
 
                 case 2:
                     answer2Background.enabled = true;
-                    answer2Background.color = new Color(0.105882f, 0.854901f, 0.074509f);
+                    answer2Background.color   = _greenHighlight;
+                    
+                    answer2Text.color = Color.white;
                     break;
 
                 case 3:
                     answer3Background.enabled = true;
-                    answer3Background.color = new Color(0.105882f, 0.854901f, 0.074509f);
+                    answer3Background.color   = _greenHighlight;
+                    
+                    answer3Text.color = Color.white;
                     break;
             }
         }
