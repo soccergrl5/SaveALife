@@ -9,6 +9,8 @@ namespace SafeALife.Questions
         public string[] ThirdAnswers;
 
         public int[] CorrectAnswers;
+        
+        public string[] Explanations;
 
         public bool HasVideo;
     }

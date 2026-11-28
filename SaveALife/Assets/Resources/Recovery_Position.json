@@ -26,6 +26,12 @@
 	3,
 	3
   ],
+  
+  "Explanations": [
+    "Turning a Patient can increase any given neck or spine Injury. So if possible don't move them then.",
+    "Recovery Position is used, so the Head stays tilted back, which means, the Tongue can't close the airway.",
+    "Most important is that the head is tilted back."
+  ],
 
   "HasVideo": true
 }

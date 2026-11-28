@@ -22,8 +22,12 @@ namespace SafeALife.Questions
 
         [SerializeField] private Image background;
 
+        [SerializeField] private Button explainButton;
+
         private int _correctAnswer = -1;
         private int _currentAnswer = 0;
+
+        private string _explanation;
         
         private void Awake()
         {
@@ -71,6 +75,11 @@ namespace SafeALife.Questions
                 answer1Toggle.isOn = false;
                 answer2Toggle.isOn = false;
             });
+
+            explainButton.onClick.AddListener(() =>
+            {
+                ExplainPopUp.Instance.Show(_explanation);
+            });
         }
 
         private void Start()
@@ -78,9 +87,11 @@ namespace SafeALife.Questions
             answer1Background.enabled = false;
             answer2Background.enabled = false;
             answer3Background.enabled = false;
+
+            explainButton.gameObject.SetActive(false);
         }
 
-        public void EnterInformation(string question, string answer1, string answer2, string answer3, int correctAnswer)
+        public void EnterInformation(string question, string answer1, string answer2, string answer3, int correctAnswer, string explanation)
         {
             questionText.text = question;
             answer1Text.text = answer1;
@@ -88,6 +99,7 @@ namespace SafeALife.Questions
             answer3Text.text = answer3;
 
             _correctAnswer = correctAnswer;
+            _explanation   = explanation;
         }
         
         public bool IsCorrect() => _currentAnswer == _correctAnswer;
@@ -99,6 +111,8 @@ namespace SafeALife.Questions
             answer1Toggle.interactable = false;
             answer2Toggle.interactable = false;
             answer3Toggle.interactable = false;
+            
+            explainButton.gameObject.SetActive(true);
 
             switch (_currentAnswer)
             {

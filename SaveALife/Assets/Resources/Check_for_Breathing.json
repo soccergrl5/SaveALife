@@ -37,5 +37,13 @@
     1
   ],
   
+  "Explanations": [
+    "Check if the Person answers, maybe they are just asleep. If not you want to be able to notice the Person Breathing, so you need to make sure, that the Tongue is not Blocking the Airway. Then use all ur senses to check if the Person is Breathing.",
+    "You don't wanna listen to long. An Adult breathes about 10 Times per Minute, so every 6 Seconds. Listening for 10 Seconds should be enough to notice if the Person is breathing normally.",
+    "Recovery Position is used when the Patient is still Breathing and we want to keep it that way.",
+    "We do CPR if a Person is not Responsive and not Breathing normally.",
+    "You want to make sure, that nothing is blocking the Airway. Like with tilting the Head, so the Tongue doesn't block it. But what about other Objects? Make sure to remove them."
+  ],
+  
   "HasVideo": true
 }

@@ -26,6 +26,12 @@
     1,
     3
   ],
+  
+  "Explanations": [
+    "The Person is Bleeding heavily. If they are loosing to much blood CPR won't work. To make sure, they are not loosing even more Blood, stop the Bleeding, then do CPR.",
+    "A deep Cut is normally handled with a Pressure Bandage, until they are at the Hospital.",
+    "You only want to put on a Tourniquet if there is no other Option left. With an Amputated Limb, that's the Case"
+  ],
 
   "HasVideo": false
 }

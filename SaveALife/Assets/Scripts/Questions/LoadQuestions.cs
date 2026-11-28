@@ -26,7 +26,7 @@ namespace SafeALife.Questions
                 questionsBody.GetComponent<RectTransform>().sizeDelta += new Vector2(0, 540);
                 
                 GameObject questionObject = Instantiate(questionPrefab, questionsBody.transform);
-                questionObject.GetComponent<QuestionDisplay>().EnterInformation(questions.Questions[i], questions.FirstAnswers[i], questions.SecondAnswers[i], questions.ThirdAnswers[i], questions.CorrectAnswers[i]);
+                questionObject.GetComponent<QuestionDisplay>().EnterInformation(questions.Questions[i], questions.FirstAnswers[i], questions.SecondAnswers[i], questions.ThirdAnswers[i], questions.CorrectAnswers[i], questions.Explanations[i]);
                 
                 QuestionManager.Instance.AddQuestion(questionObject.GetComponent<QuestionDisplay>());
             }

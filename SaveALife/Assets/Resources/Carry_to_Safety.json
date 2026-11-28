@@ -22,5 +22,10 @@
 	2
   ],
   
+  "Explanations": [
+    "Moving a Person can increase any given Injuries. So if it's not dangerous where they are, just leave them there.",
+    "Grabbing the Feet or the Arms is very uncomfortable for the Patients and also very exhausting for you. Check out the Video if you want to see the right way."
+  ],
+  
   "HasVideo": true
 }
