@@ -1,6 +1,7 @@
 using System;
 using System.IO;
 using SafeALife.Questions;
+using SafeALife.UI;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -19,7 +20,7 @@ namespace SafeALife.ThemeDetail
 
             if (!questionObject.HasVideo)
             {
-                Debug.Log("Image");
+                ThemeDetailVideoButton.Instance.ChangeToInfoGraphic();
             }
             
             string path = Application.persistentDataPath + "/" + PlayerPrefs.GetString("CurTheme") + ".json";
@@ -44,7 +45,7 @@ namespace SafeALife.ThemeDetail
             
             if (progress.CorrectAnswers < questionObject.Questions.Length ||
                 CurrentDateOverAMonth(progress.Year, progress.Month, progress.Day))
-                GetComponent<Image>().color = new Color(0.803921f, 0.972549f, 0.133333f);
+                GetComponent<Image>().color = new Color(1f, 0.854901f, 0.117647f);
             
             if (progress.CorrectAnswers == 0 || CurrentDateOverAYear(progress.Year, progress.Month, progress.Day))
                 GetComponent<Image>().color = new Color(0.898039f, 0.164705f, 0.164705f);

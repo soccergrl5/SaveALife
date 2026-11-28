@@ -96,8 +96,6 @@ namespace SafeALife.Questions
         {
             bool correct = IsCorrect();
             
-            // background.color = correct ? new Color(0.105882f, 0.854901f, 0.074509f) : new Color(0.898039f, 0.164705f, 0.164705f);
-
             answer1Toggle.interactable = false;
             answer2Toggle.interactable = false;
             answer3Toggle.interactable = false;

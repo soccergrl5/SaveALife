@@ -983,6 +983,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 10df59d0acff4e808c4e90cab2339c93, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  imageIcon: {fileID: 21300000, guid: 3314056f34a2c437ab6059002c5d23b9, type: 3}
 --- !u!1 &1172549012
 GameObject:
   m_ObjectHideFlags: 0

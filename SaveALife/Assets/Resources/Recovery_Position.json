@@ -1,0 +1,21 @@
+{
+  "Questions": [
+    "When should you not use the recovery position?"
+  ],
+
+  "FirstAnswers": [
+    "When you suspect that the person has a neck or spine injury"
+  ],
+  "SecondAnswers": [
+    "When the person is vomiting and cannot protect their own airway"
+  ],
+  "ThirdAnswers": [
+    "When the person is unconscious but is still breathing and has a pulse"
+  ],
+
+  "CorrectAnswers": [
+    1
+  ],
+
+  "HasVideo": true
+}
