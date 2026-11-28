@@ -1,29 +1,24 @@
 {
   "Questions": [
-    "TEST?",
-    "2?",
-    "3?"
+    "Where should you position your hands for proper CPR?",
+    "How many compressions should you perform per minute?"
   ],
   
   "FirstAnswers": [
-    "TEST1",
-    "1",
-    "1"
+    "On the abdomen",
+    "100 to 120 compressions, the BPM of the song Staying' Alive by the Bee Gees"
   ],
   "SecondAnswers": [
-    "TEST2",
-    "2",
-    "2"
+    "In the middle of the chest",
+    "Between 60 to 100 compressions, the range of a normal resting Heart-Rate"
   ],
   "ThirdAnswers": [
-    "TEST3",
-    "3",
-    "3"
+    "Hand placement is not that important",
+    "40 to 60 compressions, the resting Heart-Rate of an athlete"
   ],
   
   "CorrectAnswers": [
-    1,
-    1,
+    2,
     1
   ],
   
