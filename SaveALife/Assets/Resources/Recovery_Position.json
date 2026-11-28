@@ -1,20 +1,30 @@
 {
   "Questions": [
-    "When should you not use the recovery position?"
+    "When should you not use the recovery position?",
+	"What is the use of the Recovery Position?",
+	"How do you put a Person in Recovery Position?"
   ],
 
   "FirstAnswers": [
-    "When you suspect that the person has a neck or spine injury"
+    "When you suspect that the person has a neck or spine injury",
+	"Make sure that the Person is comfortable",
+	"Just roll them on a side"
   ],
   "SecondAnswers": [
-    "When the person is vomiting and cannot protect their own airway"
+    "When the person is vomiting and cannot protect their own airway",
+	"Help stabilizing an injured Back",
+	"Lay the Person on the Back and put the Feet on a higher Position (e.g. on a Chair)"
   ],
   "ThirdAnswers": [
-    "When the person is unconscious but is still breathing and has a pulse"
+    "When the person is unconscious but is still breathing and has a pulse",
+	"Prevent the Person from choking on the own Tongue",
+	"One Arm in a right angle, the other one on the cheek, bend one leg, roll the Person to the side and tilt the Head back"
   ],
 
   "CorrectAnswers": [
-    1
+    1,
+	3,
+	3
   ],
 
   "HasVideo": true

@@ -1,20 +1,25 @@
 {
   "Questions": [
-    "When should you carry someone to safety in an emergency?"
+    "When should you carry someone to safety in an emergency?",
+	"Where do you grab the Person?"
   ],
 
   "FirstAnswers": [
-    "Always carry them to safety, even when they aren’t in immediate emergency"
+    "Always carry them to safety, even when they aren’t in immediate emergency",
+	"Grab them on both Feet"
   ],
   "SecondAnswers": [
-    "Do not carry them unless they are in immediate danger and moving them is necessary"
+    "Do not carry them unless they are in immediate danger and moving them is necessary",
+	"Go under the Armpits and then grab one Arm in front of the Chest"
   ],
   "ThirdAnswers": [
-    "Never carry them yourself. Contact emergency services and wait for them to carry the person."
+    "Never carry them yourself. Contact emergency services and wait for them to carry the person.",
+	"Get them up on your back, so they don't have any Ground-Contact"
   ],
 
   "CorrectAnswers": [
-    2
+    2,
+	2
   ],
   
   "HasVideo": true

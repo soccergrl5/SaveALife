@@ -1,24 +1,44 @@
 {
   "Questions": [
     "Where should you position your hands for proper CPR?",
-    "How many compressions should you perform per minute?"
+    "How many compressions should you perform per minute?",
+	"How should the compressions be properly performed?",
+	"What should you do before starting CPR?",
+	"What should you do after about every 30 compressions?",
+    "How is mouth-to-mouth resuscitation properly performed?"
   ],
   
   "FirstAnswers": [
     "On the abdomen",
-    "100 to 120 compressions, the BPM of the song Staying' Alive by the Bee Gees"
+    "100 to 120 compressions, the BPM of the song Staying' Alive by the Bee Gees",
+	"Only use the force from your hands and only compress about 1 - 2 cm into the area, since otherwise you would risk breaking the ribs",
+	"Call Emergency Services",
+	"Nothing, just keep up the compressions",
+    "Open airways with chin-lift technique, pinch the nose and breathe into the other persons mouth. Keep a mouth-to-mouth seal.  Repeat once more. Look for the chest rising"
   ],
   "SecondAnswers": [
     "In the middle of the chest",
-    "Between 60 to 100 compressions, the range of a normal resting Heart-Rate"
+    "Between 60 to 100 compressions, the range of a normal resting Heart-Rate",
+	"The compressions are not that important as long as you do them at the correct rate",
+	"Put a something soft (like a Jacket) under the Person",
+	"Check for vital signs or consciousness",
+    "Open airways with chin-lift technique, pinch the nose and breathe into the other persons mouth. Keep your distance to the persons mouth. Repeat once more. Look for the chest rising"
   ],
   "ThirdAnswers": [
     "Hand placement is not that important",
-    "40 to 60 compressions, the resting Heart-Rate of an athlete"
+    "40 to 60 compressions, the resting Heart-Rate of an athlete",
+	"Use your body weight and compress 5 - 6 cm deep, even if it risks breaking some ribs",
+	"Tell everyone else to just move on, because you can handle this alone",
+	"Perform mouth-to-mouth resuscitation",
+    "Let an expert do it, since you might get into legal trouble otherwise"
   ],
   
   "CorrectAnswers": [
     2,
+    1,
+	3,
+	1,
+	3,
     1
   ],
   

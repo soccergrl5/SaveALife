@@ -1,0 +1,36 @@
+{
+  "Questions": [
+	"What is the number you call in an Medical Emergency?",
+	"Why would you call Emergency Services?",
+    "What are the 5 important Questions?",
+    "What should you not do on an Emergency Call?"
+  ],
+
+  "FirstAnswers": [
+	"911",
+	"Your Friend fell down the Stairs and hit his Head",
+    "Who? Where? What? How? Wait",
+    "Hang up on them, when you said everything you needed to say"
+  ],
+  "SecondAnswers": [
+	"112",
+	"Your Friend has a Splinter in his Hand",
+    "Who? Where? What Happened? What Injuries? How Many People?",
+    "Tell them your Name"
+  ],
+  "ThirdAnswers": [
+	"110",
+	"Your Friend twisted his ankle",
+    "Where? What Happened? What Injuries? How Many People? Wait",
+    "Repeat stuff, if the Operator didn't understand you correctly"
+  ],
+
+  "CorrectAnswers": [
+	2,
+	1,
+    3,
+    1
+  ],
+  
+  "HasVideo": false
+}

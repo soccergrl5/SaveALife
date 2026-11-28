@@ -1,0 +1,31 @@
+﻿{
+  "Questions": [
+    "You have a heavily Bleeding Person, who is not Breathing. What do you do?",
+    "A Person has a deep cut on their Arm. What do you do?",
+    "When would you consider cutting of the Blood supply to a Limb (put on a Tourniquet)?"
+  ],
+
+  "FirstAnswers": [
+    "Start CPR",
+    "Put on a Pressure Bandage",
+    "When there is no visual Wound, but the Person has Pain in the Limb"
+  ],
+  "SecondAnswers": [
+    "Put the Person in Recovery Position",
+    "Put on a Sticking Plaster",
+    "If there is a very deep cut on the Limb"
+  ],
+  "ThirdAnswers": [
+    "Stop the Bleeding",
+    "Put a Piece of Fabric in the Wound",
+    "If the Limb is completely amputated"
+  ],
+
+  "CorrectAnswers": [
+    3,
+    1,
+    3
+  ],
+
+  "HasVideo": false
+}

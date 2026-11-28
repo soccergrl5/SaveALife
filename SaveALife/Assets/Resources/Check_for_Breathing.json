@@ -1,24 +1,39 @@
 {
   "Questions": [
     "What is the correct order when checking person’s breathing?",
-    "For how long should you check the person’s breathing?"
+    "For how long should you check the person’s breathing?",
+	"Which Result would lead to putting the Person in Recovery Position?",
+	"Which Result would lead to starting CPR?",
+    "What do you need to do before you check a Persons Breathing?"
   ],
 
   "FirstAnswers": [
     "1. look, listen and feel  2. open the airway  3. check responsiveness",
-    "10 Seconds"
+    "10 Seconds",
+	"No Responsiveness, no Breathing",
+	"Responsiveness, normal Breathing",
+    "Check if there is something in the Persons Throat"
   ],
   "SecondAnswers": [
     "1. check responsiveness  2. open the airway  3. look, listen, feel",
-    "30 Seconds"
+    "30 Seconds",
+	"No Responsiveness, normal Breathing",
+	"No Responsiveness, normal Breathing",
+    "Lay the Person on the Belly to have a look at the Back"
   ],
   "ThirdAnswers": [
     "1. open the airway 2. look, listen, feel  3. check responsiveness",
-    "60 Seconds"
+    "60 Seconds",
+	"No Responsiveness, abnormal Breathing",
+	"No Responsiveness, no Breathing",
+    "Look for Injuries on the Body"
   ],
 
   "CorrectAnswers": [
     2,
+    1,
+	2,
+	3,
     1
   ],
   
