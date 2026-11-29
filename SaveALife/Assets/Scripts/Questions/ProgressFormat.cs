@@ -7,5 +7,8 @@ namespace SafeALife.Questions
         public int Year;
         public int Month;
         public int Day;
+
+        public int NotificationIdMonth;
+        public int NotificationIdYear;
     }
 }
